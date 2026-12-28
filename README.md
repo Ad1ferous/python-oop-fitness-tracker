@@ -1,15 +1,18 @@
-# Fitness Tracking Module — OOP Practice
+# Fitness Tracker Module — OOP Practice
 
-Learning project: a Python module that processes workout sessions using object-oriented design.
+Coursework from Yandex Practicum (2022): a Python module built around object-oriented design.
 
-**Type:** coursework, learning project (2022)
+**Type:** guided coursework, learning project
+**Provider:** Yandex Practicum
 
 ## Contents
-- `homework.py` — classes for workouts and training sessions, input validation, calculation of spent calories and result messages.
+- `homework.py` — the module: classes for workout data, input validation and result reporting.
 - `tests/` — unit tests for the module.
+- `setup.cfg` — linter configuration.
+- `requirements.txt` — dependencies.
 
 ## Stack
-Python; standard library only. Tests run with `pytest`.
+Python; pytest for tests.
 
 ## Note
-Guided coursework, not an original product. Kept as a record of Python and OOP fundamentals.
+Guided coursework, not an original product. Kept as a record of Python and OOP fundamentals. My own product work is in `ai-trip-planner-prototype` and `time-series-analysis`.
